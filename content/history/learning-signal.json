@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "sourceCounts": {
-    "predictions": 73,
-    "dedupedRows": 71,
-    "resolvedOutcomes": 72,
+    "predictions": 74,
+    "dedupedRows": 72,
+    "resolvedOutcomes": 73,
     "metricsSeries": 7
   },
   "maturity": {
@@ -18,7 +18,7 @@
   },
   "stance": {
     "discipline": {
-      "meanStep": 2.0285714285714285,
+      "meanStep": 2,
       "maxStep": 7,
       "responsiveness": 1.9,
       "collapsedFlag": false
@@ -32,9 +32,9 @@
   },
   "directionBias": {
     "horizon": "short",
-    "n": 72,
+    "n": 73,
     "bias": "none",
-    "pApprox": 0.8473896915640315,
+    "pApprox": 0.9999999989503827,
     "flags": [
       "DESCRIPTIVE_ONLY"
     ],
@@ -42,35 +42,35 @@
   },
   "scenarioCalibration": {
     "horizon": "short",
-    "resolvedScenarios": 72,
+    "resolvedScenarios": 73,
     "brier": {
-      "brier": 0.19032175925925923,
-      "reliability": 0.03064039394923897,
-      "resolution": 0.05771832604800442,
-      "uncertainty": 0.21739969135802467,
-      "n": 216
+      "brier": 0.1904579908675799,
+      "reliability": 0.032000063844404146,
+      "resolution": 0.05901043268575443,
+      "uncertainty": 0.21746835970893016,
+      "n": 219
     },
     "reliability": [
       {
         "pLow": 0,
         "pHigh": 0.2,
-        "n": 18,
-        "predMean": 0.17500000000000002,
-        "obsFreq": 0.2222222222222222
+        "n": 19,
+        "predMean": 0.17631578947368423,
+        "obsFreq": 0.21052631578947367
       },
       {
         "pLow": 0.2,
         "pHigh": 0.4,
-        "n": 129,
-        "predMean": 0.28496124031007747,
-        "obsFreq": 0.1937984496124031
+        "n": 130,
+        "predMean": 0.28569230769230763,
+        "obsFreq": 0.2
       },
       {
         "pLow": 0.4,
         "pHigh": 0.6,
-        "n": 69,
-        "predMean": 0.4643478260869565,
-        "obsFreq": 0.5797101449275363
+        "n": 70,
+        "predMean": 0.46371428571428575,
+        "obsFreq": 0.5714285714285714
       },
       {
         "pLow": 0.6,
@@ -87,8 +87,8 @@
         "obsFreq": null
       }
     ],
-    "ece": 0.09523148148148144,
-    "mce": 0.11536231884057974,
+    "ece": 0.08826484018264832,
+    "mce": 0.10771428571428565,
     "flags": [
       "SHORT_HORIZON_ONLY"
     ],
