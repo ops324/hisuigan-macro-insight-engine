@@ -455,6 +455,12 @@
       "weekSlug": "2026-W48",
       "numericValue": 7406,
       "displayValue": "7,406"
+    },
+    {
+      "date": "2026-12-23",
+      "weekSlug": "2026-W48",
+      "numericValue": 7318,
+      "displayValue": "7,318"
     }
   ],
   "日経225": [
@@ -913,6 +919,12 @@
       "weekSlug": "2026-W48",
       "numericValue": 61610,
       "displayValue": "61,610"
+    },
+    {
+      "date": "2026-12-23",
+      "weekSlug": "2026-W48",
+      "numericValue": 61014,
+      "displayValue": "61,014"
     }
   ],
   "米10年債": [
@@ -1371,6 +1383,12 @@
       "weekSlug": "2026-W48",
       "numericValue": 5.09,
       "displayValue": "5.09%"
+    },
+    {
+      "date": "2026-12-23",
+      "weekSlug": "2026-W48",
+      "numericValue": 5.02,
+      "displayValue": "5.02%"
     }
   ],
   "日本10年債": [
@@ -1715,6 +1733,12 @@
       "weekSlug": "2026-W48",
       "numericValue": 2.78,
       "displayValue": "2.78%"
+    },
+    {
+      "date": "2026-12-23",
+      "weekSlug": "2026-W48",
+      "numericValue": 2.71,
+      "displayValue": "2.71%"
     }
   ],
   "WTI原油": [
@@ -2173,6 +2197,12 @@
       "weekSlug": "2026-W48",
       "numericValue": 13572,
       "displayValue": "13,572"
+    },
+    {
+      "date": "2026-12-23",
+      "weekSlug": "2026-W48",
+      "numericValue": 13225,
+      "displayValue": "13,225"
     }
   ],
   "金": [
@@ -2631,6 +2661,12 @@
       "weekSlug": "2026-W48",
       "numericValue": 606662,
       "displayValue": "606,662"
+    },
+    {
+      "date": "2026-12-23",
+      "weekSlug": "2026-W48",
+      "numericValue": 587870,
+      "displayValue": "587,870"
     }
   ],
   "USD/JPY": [
@@ -2927,6 +2963,12 @@
       "weekSlug": "2026-W48",
       "numericValue": 160.88,
       "displayValue": "160.88"
+    },
+    {
+      "date": "2026-12-23",
+      "weekSlug": "2026-W48",
+      "numericValue": 161.68,
+      "displayValue": "161.68"
     }
   ]
 }
