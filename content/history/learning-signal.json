@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "sourceCounts": {
-    "predictions": 79,
-    "dedupedRows": 77,
-    "resolvedOutcomes": 78,
+    "predictions": 80,
+    "dedupedRows": 78,
+    "resolvedOutcomes": 79,
     "metricsSeries": 7
   },
   "maturity": {
@@ -18,7 +18,7 @@
   },
   "stance": {
     "discipline": {
-      "meanStep": 1.881578947368421,
+      "meanStep": 1.8571428571428572,
       "maxStep": 7,
       "responsiveness": 1.8181818181818181,
       "collapsedFlag": false
@@ -32,7 +32,7 @@
   },
   "directionBias": {
     "horizon": "short",
-    "n": 78,
+    "n": 79,
     "bias": "none",
     "pApprox": 0.9999999989503827,
     "flags": [
@@ -42,13 +42,13 @@
   },
   "scenarioCalibration": {
     "horizon": "short",
-    "resolvedScenarios": 78,
+    "resolvedScenarios": 79,
     "brier": {
-      "brier": 0.18881153846153848,
-      "reliability": 0.036270041621796,
-      "resolution": 0.06524285555999457,
-      "uncertainty": 0.21778435239973704,
-      "n": 234
+      "brier": 0.18834135021097048,
+      "reliability": 0.036461124977348644,
+      "resolution": 0.06596235697364553,
+      "uncertainty": 0.21784258220726735,
+      "n": 237
     },
     "reliability": [
       {
@@ -61,16 +61,16 @@
       {
         "pLow": 0.2,
         "pHigh": 0.4,
-        "n": 138,
-        "predMean": 0.28673913043478255,
-        "obsFreq": 0.2028985507246377
+        "n": 140,
+        "predMean": 0.2865714285714285,
+        "obsFreq": 0.2
       },
       {
         "pLow": 0.4,
         "pHigh": 0.6,
-        "n": 75,
-        "predMean": 0.4621333333333333,
-        "obsFreq": 0.5733333333333334
+        "n": 76,
+        "predMean": 0.4619736842105263,
+        "obsFreq": 0.5789473684210527
       },
       {
         "pLow": 0.6,
@@ -87,8 +87,8 @@
         "obsFreq": null
       }
     ],
-    "ece": 0.08628205128205127,
-    "mce": 0.11120000000000008,
+    "ece": 0.08983122362869192,
+    "mce": 0.11697368421052634,
     "flags": [
       "SHORT_HORIZON_ONLY"
     ],
