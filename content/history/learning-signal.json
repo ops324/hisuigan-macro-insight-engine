@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "sourceCounts": {
-    "predictions": 80,
-    "dedupedRows": 78,
-    "resolvedOutcomes": 79,
+    "predictions": 81,
+    "dedupedRows": 79,
+    "resolvedOutcomes": 80,
     "metricsSeries": 7
   },
   "maturity": {
@@ -18,7 +18,7 @@
   },
   "stance": {
     "discipline": {
-      "meanStep": 1.8571428571428572,
+      "meanStep": 1.8333333333333333,
       "maxStep": 7,
       "responsiveness": 1.8181818181818181,
       "collapsedFlag": false
@@ -32,7 +32,7 @@
   },
   "directionBias": {
     "horizon": "short",
-    "n": 79,
+    "n": 80,
     "bias": "none",
     "pApprox": 0.9999999989503827,
     "flags": [
@@ -42,13 +42,13 @@
   },
   "scenarioCalibration": {
     "horizon": "short",
-    "resolvedScenarios": 79,
+    "resolvedScenarios": 80,
     "brier": {
-      "brier": 0.18834135021097048,
-      "reliability": 0.036461124977348644,
-      "resolution": 0.06596235697364553,
-      "uncertainty": 0.21784258220726735,
-      "n": 237
+      "brier": 0.1878829166666667,
+      "reliability": 0.03673702795498849,
+      "resolution": 0.06675341684387737,
+      "uncertainty": 0.2178993055555556,
+      "n": 240
     },
     "reliability": [
       {
@@ -61,16 +61,16 @@
       {
         "pLow": 0.2,
         "pHigh": 0.4,
-        "n": 140,
-        "predMean": 0.2865714285714285,
-        "obsFreq": 0.2
+        "n": 142,
+        "predMean": 0.28640845070422527,
+        "obsFreq": 0.19718309859154928
       },
       {
         "pLow": 0.4,
         "pHigh": 0.6,
-        "n": 76,
-        "predMean": 0.4619736842105263,
-        "obsFreq": 0.5789473684210527
+        "n": 77,
+        "predMean": 0.46181818181818185,
+        "obsFreq": 0.5844155844155844
       },
       {
         "pLow": 0.6,
@@ -87,8 +87,8 @@
         "obsFreq": null
       }
     ],
-    "ece": 0.08983122362869192,
-    "mce": 0.11697368421052634,
+    "ece": 0.0932916666666666,
+    "mce": 0.12259740259740254,
     "flags": [
       "SHORT_HORIZON_ONLY"
     ],
